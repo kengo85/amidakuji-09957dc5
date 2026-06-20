@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>あみだくじゲーム</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎋 あみだくじ 🎋</h1>
+        <p class="subtitle">線を選んでスタート！どの結果にたどり着くかな？</p>
+
+        <div class="settings">
+            <div class="setting-group">
+                <label>人数：</label>
+                <button class="btn-count" onclick="changeCount(-1)">−</button>
+                <span id="playerCount">4</span>
+                <button class="btn-count" onclick="changeCount(1)">＋</button>
+            </div>
+            <div class="setting-group">
+                <label>横線の数：</label>
+                <button class="btn-count" onclick="changeLines(-1)">−</button>
+                <span id="lineCount">6</span>
+                <button class="btn-count" onclick="changeLines(1)">＋</button>
+            </div>
+        </div>
+
+        <div class="result-inputs" id="resultInputs"></div>
+
+        <div class="buttons">
+            <button class="btn-generate" onclick="generateAmida()">🔄 あみだくじを生成</button>
+            <button class="btn-reveal" onclick="revealAll()">👀 全結果を表示</button>
+            <button class="btn-reset" onclick="resetGame()">🔁 リセット</button>
+        </div>
+
+        <div class="canvas-wrapper">
+            <canvas id="amidaCanvas"></canvas>
+        </div>
+
+        <div class="result-display" id="resultDisplay"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
